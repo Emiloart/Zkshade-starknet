@@ -125,4 +125,4 @@ This repo proves the Cairo-side recovery primitive only:
 - recovery succeeds only when the recomputed commitment matches the stored value
 - no plaintext identity data is stored or required
 
-The future ShadeFast integration can add client-side recovery-material storage, proof/call submission, and a Supabase bridge for restoring an anonymous ShadeFast session after successful Starknet verification.
+The future ShadeFast integration can and will add client-side recovery-material storage, proof/call submission, and a Supabase bridge for restoring an anonymous ShadeFast session after successful Starknet verification.
