@@ -1,4 +1,4 @@
-# ZKShade Starknet
+# ZKShade Starknet 
 
 ZKShade Starknet is a Cairo prototype for anonymous identity recovery on Starknet. It stores only an opaque `recovery_id -> commitment` mapping, where the commitment is derived from private recovery material and a randomizer, so a user can later prove identity continuity without putting email, phone, username, Supabase UUID, or other personally identifying data on-chain.
 
